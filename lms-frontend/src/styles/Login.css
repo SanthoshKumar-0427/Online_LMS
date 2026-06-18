@@ -1,0 +1,26 @@
+.login {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.login form {
+  width: 300px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login input {
+  padding: 12px;
+  font-size: 16px;
+}
+
+.login button {
+  padding: 12px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
